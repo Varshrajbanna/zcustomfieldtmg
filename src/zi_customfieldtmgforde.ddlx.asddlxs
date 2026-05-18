@@ -1,0 +1,81 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'CustomFieldTmgForDe', 
+    typeNamePlural: 'CustomFieldTmgForDes', 
+    title: {
+      type: #STANDARD, 
+      label: 'CUSTOM FIELD TMG FOR DESCRIPTION', 
+      value: 'Srno'
+    }
+  }
+}
+annotate view ZI_CustomFieldTmgForDe with
+{
+  @UI.identification: [ {
+    position: 1 , 
+    label: 'Srno'
+  } ]
+  @UI.lineItem: [ {
+    position: 1 , 
+    label: 'Srno'
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_CustomFieldTmgForDe', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'CUSTOM FIELD TMG FOR DESCRIPTION', 
+    position: 1 
+  } ]
+  Srno;
+  
+  @UI.identification: [ {
+    position: 2 , 
+    label: 'Freight'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 , 
+    label: 'Freight'
+  } ]
+  Freight;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'Insurance'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'Insurance'
+  } ]
+  Insurance;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'Shipment'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'Shipment'
+  } ]
+  Shipment;
+  
+  @UI.identification: [ {
+    position: 5 , 
+    label: 'Portofentry'
+  } ]
+  @UI.lineItem: [ {
+    position: 5 , 
+    label: 'Portofentry'
+  } ]
+  Portofentry;
+  
+  @UI.identification: [ {
+    position: 6 , 
+    label: 'Finaldes'
+  } ]
+  @UI.lineItem: [ {
+    position: 6 , 
+    label: 'Finaldes'
+  } ]
+  Finaldes;
+}

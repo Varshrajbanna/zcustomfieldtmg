@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_CustomFieldTmgForDe_S'
+define service ZUI_CUSTOMFIELDTMGFORDE {
+  expose ZI_CUSTOMFIELDTMGFORDE_S as CustomFieldTmgFoAll;
+  expose ZI_CUSTOMFIELDTMGFORDE as CustomFieldTmgForDe;
+}
